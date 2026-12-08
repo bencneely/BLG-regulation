@@ -1,2 +1,1 @@
-# BLG-regulation
-Data and code used for "Evaluation of a protected-slot length limit on Bluegill abundance, length structure, and mortality" submitted to Transactions of the Kansas Academy of Science
+Data and code used for "Evaluation of a protected-slot length limit on Bluegill abundance, length structure, and mortality" published in Transactions of the Kansas Academy of Science. https://doi.org/10.1660/062.127.0305
